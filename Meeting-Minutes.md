@@ -1,8 +1,13 @@
 Tuber Meeting Minutes
+
 Date/Location: 9/04/2019, Online
+
 Attendees: HJ, CW, AD, RE
+
 Start: 9:21 am
+
 End: 9:58 am
+
 Vision Document 
 
 Decisions
