@@ -55,7 +55,7 @@ Decisions
 Actions
 =======
 * Unit test classes - HJ
-* Interface User classes -RE
+* User classes -RE
 * Save and Load - AD
 * Review iteration progress and provide feedback - CW
 
